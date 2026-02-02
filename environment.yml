@@ -7,4 +7,4 @@ channels:
 dependencies:
   - python=3.10
   - numpy
-prefix: D:\anaconda3\envs\py310_test
+
